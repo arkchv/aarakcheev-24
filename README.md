@@ -1,16 +1,25 @@
-## Hi there 👋
+## Привет! Я Александр Аракчеев 👋  
 
-<!--
-**aarakcheev-24/aarakcheev-24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Студент РАНХиГС, направление **финансы и аналитика**  
+🚀 Изучаю **Python, Data Analysis и автоматизацию бизнес-процессов**  
+📊 Работаю с **финансовыми моделями, Telegram-ботами и e-commerce аналитикой**  
 
-Here are some ideas to get you started:
+### 💡 Навыки
+- Python (pandas, matplotlib, telebot)  
+- Excel / DataLens / Power BI  
+- Финансовый анализ и моделирование  
+- Telegram API, Google Sheets API  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📂 Проекты
+- 🤖 **Tron Escrow Bot** — гарант для сделок с USDT  
+- 📈 **Finance Dashboard** — анализ прибыли по SKU  
+- 🌐 **LKTrade Optimization** — SEO и аналитика карточек  
+
+---
+
+### 📫 Контакты
+📧 [alex.arakcheev06@mail.ru](mailto:alex.arakcheev06@mail.ru)  
+💬 Telegram: [@aarkchv](https://t.me/aarkchv)  
+📍 Москва  
